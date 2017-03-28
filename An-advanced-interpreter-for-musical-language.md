@@ -1,8 +1,7 @@
 The goal of this project is to write an interpreter for musical language that has some expressive capabilities beyond the usual musical language. A language to express music must be designed, which needs to offer:
-
-    Expression of notes in tones and semitones, taking into account the octave.
-    Expression of duration of each note, allowing simpler notation for grouping (e.g. four eight-notes, triplets or other tuplets)
-    Expression of the beat (3/4, 4/4, 6/8, etc) and check of its consistency in the defined bars
+Expression of notes in tones and semitones, taking into account the octave.
+Expression of duration of each note, allowing simpler notation for grouping (e.g. four eight-notes, triplets or other tuplets)
+Expression of the beat (3/4, 4/4, 6/8, etc) and check of its consistency in the defined bars
 
 But we want our music to allow computational treatment, so the language must include
 
