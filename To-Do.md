@@ -1,0 +1,3 @@
+# TO DO list
+## Chords
+Major, minor, Aug, dis, ...
