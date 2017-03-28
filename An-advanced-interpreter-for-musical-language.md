@@ -1,16 +1,16 @@
 The goal of this project is to write an interpreter for musical language that has some expressive capabilities beyond the usual musical language. A language to express music must be designed, which needs to offer:
 
-    * Expression of notes in tones and semitones, taking into account the octave.
-    * Expression of duration of each note, allowing simpler notation for grouping (e.g. four eight-notes, triplets or other tuplets)
-    * Expression of the beat (3/4, 4/4, 6/8, etc) and check of its consistency in the defined bars
+    Expression of notes in tones and semitones, taking into account the octave.
+    Expression of duration of each note, allowing simpler notation for grouping (e.g. four eight-notes, triplets or other tuplets)
+    Expression of the beat (3/4, 4/4, 6/8, etc) and check of its consistency in the defined bars
 
 But we want our music to allow computational treatment, so the language must include
 
-    * Variable definition: Variables can be used to express the value for any musical entity (note, duration, beat...).
-    * Expressions: Variables can be modified with basic operations (e.g. raise note half a tone, divide duration in two, etc)
-    * Function definition: A chorus or a line in the composition can be wrapped in a function, so the passage can be played just calling the function.
-    * Parameter passing: Functions may have parameters that will determine certain aspects of the passage (e.g. the same function can be called twice with different values for 'initialnote' or 'duration' parameters to play it in a different pitch or with a different speed). Functions must allow recursivity.
-    * The language must allow repetition and alternatives. 
+    Variable definition: Variables can be used to express the value for any musical entity (note, duration, beat...).
+    Expressions: Variables can be modified with basic operations (e.g. raise note half a tone, divide duration in two, etc)
+    Function definition: A chorus or a line in the composition can be wrapped in a function, so the passage can be played just calling the function.
+    Parameter passing: Functions may have parameters that will determine certain aspects of the passage (e.g. the same function can be called twice with different values for 'initialnote' or 'duration' parameters to play it in a different pitch or with a different speed). Functions must allow recursivity.
+    The language must allow repetition and alternatives. 
 
 With all these features, a musical theme written in this language will look as a hybrid between a computer program and a nummerical music description.
 
@@ -29,10 +29,10 @@ Speed can be set defining a duration (r, b, n, c, sc, f, sf) followed by a numbe
 
 A Transport can also be defined, which will cause the pitch to be raised the number of specified semitones (or lowered if the value is negative).
 
-`function starwars(int n, int d) {`
-   `Beat 4:4`
-   `Speed n:d`
-   `Transport n`
+`function starwars(int n, int d) {
+ Beat 4:4
+ Speed n:d
+ Transport n`
 
    `Chorus {`
       `Voice Trumpet | La.n La.n La.n Fa.c* Do4.sc | La.n Fa.c* Do4.sc La.b | Mi4.n Mi4 Mi4 Fa4.c* Do4.sc | bLa.n Fac* Do4.sc La.b |`
