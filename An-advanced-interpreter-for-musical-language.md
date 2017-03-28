@@ -28,16 +28,16 @@ Speed can be set defining a duration (r, b, n, c, sc, f, sf) followed by a numbe
 
 A Transport can also be defined, which will cause the pitch to be raised the number of specified semitones (or lowered if the value is negative).
 
-`function starwars(int n, int d) {
- Beat 4:4
- Speed n:d
- Transport n`
+``` function starwars(int n, int d) {```
+ ```Beat 4:4```
+ ```Speed n:d```
+ ```Transport n```
 
-   `Chorus {`
-      `Voice Trumpet | La.n La.n La.n Fa.c* Do4.sc | La.n Fa.c* Do4.sc La.b | Mi4.n Mi4 Mi4 Fa4.c* Do4.sc | bLa.n Fac* Do4.sc La.b |`
-      `Voice Saxo    | Mi.n Mi.n Mi.n Quiet.n      | Mi.n Quiet.n     Mi.b  | La.n La La Quiet.n          | Quiet.b           Mi.b |`
-   `}`
-`}   `
+````   `Chorus {`````
+      `````Voice Trumpet | La.n La.n La.n Fa.c* Do4.sc | La.n Fa.c* Do4.sc La.b | Mi4.n Mi4 Mi4 Fa4.c* Do4.sc | bLa.n Fac* Do4.sc La.b |`````
+      `````Voice Saxo    | Mi.n Mi.n Mi.n Quiet.n      | Mi.n Quiet.n     Mi.b  | La.n La La Quiet.n          | Quiet.b           Mi.b |`````
+   `````}`````
+`````}   `````
 
 Once a passage is defined, we can play it altering its pitch and speed. E.g.:
 
