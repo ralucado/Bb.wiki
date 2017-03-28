@@ -5,11 +5,11 @@ The goal of this project is to write an interpreter for musical language that ha
 
 But we want our music to allow computational treatment, so the language must include
 
-Variable definition: Variables can be used to express the value for any musical entity (note, duration, beat...).
-Expressions: Variables can be modified with basic operations (e.g. raise note half a tone, divide duration in two, etc)
-Function definition: A chorus or a line in the composition can be wrapped in a function, so the passage can be played just calling the function.
-Parameter passing: Functions may have parameters that will determine certain aspects of the passage (e.g. the same function can be called twice with different values for 'initialnote' or 'duration' parameters to play it in a different pitch or with a different speed). Functions must allow recursivity.
-The language must allow repetition and alternatives. 
+* Variable definition: Variables can be used to express the value for any musical entity (note, duration, beat...).
+* Expressions: Variables can be modified with basic operations (e.g. raise note half a tone, divide duration in two, etc)
+* Function definition: A chorus or a line in the composition can be wrapped in a function, so the passage can be played just calling the function.
+* Parameter passing: Functions may have parameters that will determine certain aspects of the passage (e.g. the same function can be called twice with different values for 'initialnote' or 'duration' parameters to play it in a different pitch or with a different speed). Functions must allow recursivity.
+* The language must allow repetition and alternatives. 
 
 With all these features, a musical theme written in this language will look as a hybrid between a computer program and a nummerical music description.
 
